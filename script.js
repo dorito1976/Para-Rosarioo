@@ -83,7 +83,14 @@ const surprises = [
   songUrl:"https://www.youtube.com/watch?v=BBAtAM7vtgc"
 },
 
-  { type:"Cupón", icon:"✳", title:"Vale por una tarde juntos", text:"Una tarde sin mirar el reloj: paseo, algo rico y tiempo para nosotros. Tú eliges el plan." },
+  
+{
+  type:"Vale",
+  icon:"♡",
+  title:"Vale por una tarde juntos ❤️",
+  text:"Una tarde sin mirar el reloj: un paseo, algo rico y tiempo para nosotros. Quiero disfrutar cada momento contigo, sin apuros y sin importar el plan.\n\nCanjeable cuando quieras, mi niña. ♡"
+},
+
   { type:"Carta", icon:"♡", title:"Lo que admiro de ti", text:"Admiro muchas cosas de ti, incluso algunas que quizá tú no notas. Me encanta tu manera de ser y la fuerza que tienes para seguir adelante." },
   { type:"Recuerdo", icon:"⌁", title:"Un momento que repetiría", text:"Si pudiera volver a vivir un día contigo, elegiría este: [escribe aquí el día o momento y por qué]." },
   { type:"Sorpresa", icon:"✧", title:"Abre cuando necesites cariño", text:"Imagina que te estoy dando un abrazo largo. De esos que dicen todo sin tener que explicar nada. Este abrazo queda reservado para ti." },
