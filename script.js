@@ -68,20 +68,30 @@ function renderCalendar(){
   });
   updateProgress();
 }
+
 function openDay(day){
   const item=surprises[day-1];
   activeDay=day;
   document.getElementById("modal-day").textContent=`DÍA ${String(day).padStart(2,"0")} · DICIEMBRE`;
   document.getElementById("modal-icon").textContent=item.icon;
   document.getElementById("modal-title").textContent=item.title;
+
   const content=document.getElementById("modal-content");
   content.replaceChildren();
-  const p=document.createElement("p");p.textContent=item.text;content.appendChild(p);
-  if(item.photo){
-    const img=document.createElement("img");img.className="photo-placeholder";img.src=item.photo;img.alt="Fotografía de un recuerdo juntos";content.appendChild(img);
-  
 
-if(item.songUrl){
+  const p=document.createElement("p");
+  p.textContent=item.text;
+  content.appendChild(p);
+
+  if(item.photo){
+    const img=document.createElement("img");
+    img.className="photo-placeholder";
+    img.src=item.photo;
+    img.alt="Fotografía de un recuerdo juntos";
+    content.appendChild(img);
+  }
+
+  if(item.songUrl){
     const link=document.createElement("a");
     link.href=item.songUrl;
     link.target="_blank";
@@ -99,19 +109,11 @@ if(item.songUrl){
     content.appendChild(audio);
   }
 
-
-  if(item.audioUrl){
-    const audio=document.createElement("audio");
-    audio.controls=true;
-    audio.preload="metadata";
-    audio.src=item.audioUrl;
-    audio.style.width="100%";
-    content.appendChild(audio);
-  }
-
   document.getElementById("done-button").textContent=opened.has(day)?"Cerrar sorpresa":"Guardar este momento";
-  modal.classList.add("visible");modal.setAttribute("aria-hidden","false");
+  modal.classList.add("visible");
+  modal.setAttribute("aria-hidden","false");
 }
+
 function closeModal(){
   modal.classList.remove("visible");modal.setAttribute("aria-hidden","true");
   if(activeDay&&!opened.has(activeDay)){
