@@ -12,7 +12,13 @@ const surprises = [
   { type:"Mensaje", icon:"♡", title:"Una de mis cosas favoritas", text:"Una de mis cosas favoritas de ti es esa forma tan tuya de hacer especiales hasta los momentos más simples." },
   { type:"Cupón", icon:"✳", title:"Vale por una cita", text:"Este cupón se puede canjear por una cita elegida por ti. Sin apuros, con muchas risas y con toda mi atención." },
   { type:"Recuerdo", icon:"⌁", title:"¿Te acuerdas de…?", text:"Hoy quiero que recordemos uno de esos momentos que quizá parecen pequeños, pero que guardo con muchísimo cariño. Aquí puedes escribir la anécdota que compartimos." },
-  { type:"Sorpresa", icon:"✧", title:"Una sorpresa para ti", text:"Hoy tienes una sorpresa pendiente. Cuando nos veamos, te la entrego. No vale hacer trampa e intentar adivinarla." },
+  { 
+  type:"Audio",
+  icon:"♫",
+  title:"Un mensaje con mi voz",
+  text:"Quería dejarte algo que puedas escuchar siempre que quieras. Te amo, mi niña hermosa.",
+  audioUrl:"assets/audio/para_mi_guagua.ogg"
+},
   { type:"Mensaje", icon:"♡", title:"Para un día cualquiera", text:"Por si hoy no te lo han dicho: eres una persona increíble y me siento muy afortunado de compartir mi vida contigo." },
   { type:"Foto", icon:"▧", title:"Otro pedacito de nosotros", text:"Una foto para guardar y volver a mirar. Reemplaza este espacio por una imagen especial.", photo:"" },
   { type:"Canción", icon:"♫", title:"Escúchala pensando en mí", text:"Te dejo una canción para acompañar un ratito de tu día.", songUrl:"" },
