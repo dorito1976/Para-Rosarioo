@@ -82,6 +82,14 @@ function openDay(day){
   }
   if(item.songUrl){
     const link=document.createElement("a");link.href=item.songUrl;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Escuchar nuestra canción ↗";content.appendChild(link);
+    if(item.audioUrl){
+    const audio=document.createElement("audio");
+    audio.controls=true;
+    audio.preload="metadata";
+    audio.src=item.audioUrl;
+    audio.style.width="100%";
+    content.appendChild(audio);
+    }
   }
   document.getElementById("done-button").textContent=opened.has(day)?"Cerrar sorpresa":"Guardar este momento";
   modal.classList.add("visible");modal.setAttribute("aria-hidden","false");
