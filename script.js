@@ -42,7 +42,14 @@ const surprises = [
   text:"Una cita donde tú eliges, mi amorsh. Podemos salir a caminar, conversar, ir a comer a una parte y disfrutar de nuestro tiempo juntos. Lo importante es estar contigo y crear otro recuerdo bonito.\n\nCanjeable cuando quieras. ♡"
 },
 
-  { type:"Recuerdo", icon:"⌁", title:"¿Te acuerdas de…?", text:"Hoy quiero que recordemos uno de esos momentos que quizá parecen pequeños, pero que guardo con muchísimo cariño. Aquí puedes escribir la anécdota que compartimos." },
+  
+{
+  type:"Recuerdo",
+  icon:"♡",
+  title:"Uno de mis días favoritos ❤️",
+  text:"Creo que ese fue uno de los mejores días de mi vida. Además de ser una de nuestras primeras salidas, fue un día muy lindo que disfruté muchísimo contigo. Incluso recuerdo el completo que te compré y que al final no te comiste JAJA. Son esos pequeños detalles los que hacen que guarde ese día con tanto cariño.\n\nCon amor, siempre. ♡"
+},
+
   { 
   type:"Audio",
   icon:"♫",
