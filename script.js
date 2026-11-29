@@ -44,7 +44,7 @@ const modal = document.getElementById("modal");
 const opened = new Set(JSON.parse(localStorage.getItem("rosario-opened-days") || "[]"));
 const today = new Date();
 const isDecember2026 = today.getFullYear() === 2026 && today.getMonth() === 11;
-const currentDay = isDecember2026 ? today.getDate() : (today.getFullYear() > 2026 ? 25 : 0);
+const currentDay = 25;
 let activeDay = null;
 
 function updateProgress(){
