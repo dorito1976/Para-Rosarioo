@@ -12,7 +12,7 @@ const surprises = [
   title:"Para mi guagua ❤️",
   text:"Rosario, me gusta todo de ti. Eres lo más lindo de mi vida y por ti quiero esforzarme todo lo posible, porque quiero darte siempre lo mejor que pueda, mi niña hermosa.\n\nPara mí eres lo más lindo del mundo. No hay nadie como tú y, a pesar de todas las adversidades, sigues adelante. Admiro mucho eso de ti.\n\nQuiero que sepas que siempre voy a estar para apoyarte, amarte y mimarte. Porque eso es lo que quiero en mi vida: verte feliz, darte todo el cariño que pueda y hacerte sentir lo mucho que significas para mí.\n\nQuiero esforzarme cada día para entregarte lo mejor de mí, porque tú mereces muchísimo.\n\nTe amo mucho, mi niña. ❤️"
 },
-  { 
+    { 
   type:"Foto",
   icon:"▧",
   title:"Un recuerdo nuestro ❤️",
