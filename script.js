@@ -91,7 +91,14 @@ const surprises = [
   text:"Una tarde sin mirar el reloj: un paseo, algo rico y tiempo para nosotros. Quiero disfrutar cada momento contigo, sin apuros y sin importar el plan.\n\nCanjeable cuando quieras, mi niña. ♡"
 },
 
-  { type:"Carta", icon:"♡", title:"Lo que admiro de ti", text:"Admiro muchas cosas de ti, incluso algunas que quizá tú no notas. Me encanta tu manera de ser y la fuerza que tienes para seguir adelante." },
+  
+{
+  type:"Carta",
+  icon:"♡",
+  title:"¿Qué admiro de ti? ❤️",
+  text:"Bueno, admiro muchísimas cosas de ti, pero si hay algo que destaca por sobre todo es la fuerza que tienes para seguir adelante, incluso en los momentos difíciles.\n\nSé que no siempre tienes días felices, que hay momentos en los que quizás las cosas no son fáciles para ti y aun así sigues haciendo lo que tienes que hacer. Y eso es algo que admiro muchísimo de ti. Quizás no te das cuenta de lo fuerte que eres, pero yo sí lo veo y me siento muy orgulloso de ti.\n\nPero realmente me gusta admirarte completa. Todo lo que haces, cada pequeño detalle y cada cosa que forma parte de ti me parece lindo.\n\nTus imperfecciones, tus detalles, tus lunares… para mí todo eso te hace aún más hermosa. No hay una parte de ti que quisiera cambiar, porque cada parte tuya tiene algo que me encanta.\n\nQuiero que nunca olvides que para mí eres hermosa tal y como eres, incluso en esos días en los que tú misma no logres verlo.\n\nTe admiro muchísimo, mi niña hermosa. ❤️"
+},
+
   { type:"Recuerdo", icon:"⌁", title:"Un momento que repetiría", text:"Si pudiera volver a vivir un día contigo, elegiría este: [escribe aquí el día o momento y por qué]." },
   { type:"Sorpresa", icon:"✧", title:"Abre cuando necesites cariño", text:"Imagina que te estoy dando un abrazo largo. De esos que dicen todo sin tener que explicar nada. Este abrazo queda reservado para ti." },
   { type:"Foto", icon:"▧", title:"Nuestra pequeña galería", text:"Agrega aquí esa foto que siempre te hace sonreír.", photo:"" },
