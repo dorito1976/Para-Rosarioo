@@ -1,4 +1,4 @@
-2/*
+/*
   CALENDARIO PARA ROSARIO
   Personaliza los textos dentro de surprises.
   Para fotos, guarda tus imágenes en assets/fotos/ y usa:
