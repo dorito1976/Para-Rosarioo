@@ -34,7 +34,14 @@ const surprises = [
   text:"Me acuerdo de nuestra primera salida, cuando fuimos a comer handroll. Estaba muy nervioso, pero a la vez sentí mucha conexión contigo. No sé si en ese momento imaginaba todo lo que llegaríamos a vivir, pero sin duda es un recuerdo que guardo con mucho cariño.\n\nCon amor, siempre. ♡"
 },
 
-  { type:"Cupón", icon:"✳", title:"Vale por una cita", text:"Este cupón se puede canjear por una cita elegida por ti. Sin apuros, con muchas risas y con toda mi atención." },
+  
+{
+  type:"Vale",
+  icon:"♡",
+  title:"Vale por una cita ❤️",
+  text:"Una cita donde tú eliges, mi amorsh. Podemos salir a caminar, conversar, ir a comer a una parte y disfrutar de nuestro tiempo juntos. Lo importante es estar contigo y crear otro recuerdo bonito.\n\nCanjeable cuando quieras. ♡"
+},
+
   { type:"Recuerdo", icon:"⌁", title:"¿Te acuerdas de…?", text:"Hoy quiero que recordemos uno de esos momentos que quizá parecen pequeños, pero que guardo con muchísimo cariño. Aquí puedes escribir la anécdota que compartimos." },
   { 
   type:"Audio",
