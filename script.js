@@ -65,7 +65,15 @@ const surprises = [
   text:"1. Tu personalidad, porque es una de las cosas que te hacen única.\n\n2. Tu forma de ser, porque no quisiera que cambiaras nada de ti.\n\n3. La manera en que me tratas y me haces sentir querido.\n\n4. Tus ojos, porque podría quedarme mirándolos durante horas.\n\n5. Que estés para mí, incluso en los momentos en que más te necesito.\n\n6. Tu pelo, porque simplemente me encanta.\n\n7. Tu cara, porque no hay nada que me guste más que verte.\n\n8. Tus gustos, porque me encanta conocer cada pequeña cosa que te gusta.\n\n9. Tu forma de pensar, porque me gusta conocer cómo ves el mundo.\n\n10. Todo de ti, porque al final no hay una sola cosa que cambiaría de la persona de la que me enamoré."
 },
 
-  { type:"Foto", icon:"▧", title:"Otro pedacito de nosotros", text:"Una foto para guardar y volver a mirar. Reemplaza este espacio por una imagen especial.", photo:"" },
+ 
+{
+  type:"Foto",
+  icon:"▧",
+  title:"Un momento limdo contigo ❤️",
+  text:"Porque contigo hasta los momentos más simples terminan convirtiéndose en recuerdos que me sacan una sonrisa. Quiero seguir viviendo muchos momentos así contigo, mi wawaaaa<33.",
+  photo:"assets/fotos/05_momento_divertido.jpg"
+},
+
   { type:"Canción", icon:"♫", title:"Escúchala pensando en mí", text:"Te dejo una canción para acompañar un ratito de tu día.", songUrl:"" },
   { type:"Cupón", icon:"✳", title:"Vale por una tarde juntos", text:"Una tarde sin mirar el reloj: paseo, algo rico y tiempo para nosotros. Tú eliges el plan." },
   { type:"Carta", icon:"♡", title:"Lo que admiro de ti", text:"Admiro muchas cosas de ti, incluso algunas que quizá tú no notas. Me encanta tu manera de ser y la fuerza que tienes para seguir adelante." },
