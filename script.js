@@ -12,7 +12,13 @@ const surprises = [
   title:"Para mi guagua ❤️",
   text:"Rosario, me gusta todo de ti. Eres lo más lindo de mi vida y por ti quiero esforzarme todo lo posible, porque quiero darte siempre lo mejor que pueda, mi niña hermosa.\n\nPara mí eres lo más lindo del mundo. No hay nadie como tú y, a pesar de todas las adversidades, sigues adelante. Admiro mucho eso de ti.\n\nQuiero que sepas que siempre voy a estar para apoyarte, amarte y mimarte. Porque eso es lo que quiero en mi vida: verte feliz, darte todo el cariño que pueda y hacerte sentir lo mucho que significas para mí.\n\nQuiero esforzarme cada día para entregarte lo mejor de mí, porque tú mereces muchísimo.\n\nTe amo mucho, mi niña. ❤️"
 },
-  { type:"Foto", icon:"▧", title:"Un recuerdo nuestro", text:"Aquí va una foto que me encanta de nosotros. Cada vez que la veo, vuelvo a ese momento.", photo:"" },
+  { 
+  type:"Foto",
+  icon:"▧",
+  title:"Un recuerdo nuestro ❤️",
+  text:"Una de mis cosas favoritas es tener recuerdos contigo. Quiero que guardemos muchos más momentos así, mi niña hermosa.",
+  photo:"assets/fotos/01_nosotros_filtro.jpg"
+},
   { type:"Canción", icon:"♫", title:"La canción de hoy", text:"Hay canciones que, sin querer, terminan teniendo tu nombre. Esta es una de ellas.", songUrl:"" },
   { type:"Mensaje", icon:"♡", title:"Una de mis cosas favoritas", text:"Una de mis cosas favoritas de ti es esa forma tan tuya de hacer especiales hasta los momentos más simples." },
   { type:"Cupón", icon:"✳", title:"Vale por una cita", text:"Este cupón se puede canjear por una cita elegida por ti. Sin apuros, con muchas risas y con toda mi atención." },
