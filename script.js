@@ -26,7 +26,14 @@ const surprises = [
   text:"Quería compartirte esta canción porque me gusta y quería que también formara parte de nuestros recuerdos. Espero que cuando la escuches te acuerdes un poquito de mí, mi niña.",
   songUrl:"https://www.youtube.com/watch?v=SOJpE1KMUbo"
 },
-  { type:"Mensaje", icon:"♡", title:"Una de mis cosas favoritas", text:"Una de mis cosas favoritas de ti es esa forma tan tuya de hacer especiales hasta los momentos más simples." },
+  
+{
+  type:"Recuerdo",
+  icon:"♡",
+  title:"Nuestra primera salida ❤️",
+  text:"Me acuerdo de nuestra primera salida, cuando fuimos a comer handroll. Estaba muy nervioso, pero a la vez sentí mucha conexión contigo. No sé si en ese momento imaginaba todo lo que llegaríamos a vivir, pero sin duda es un recuerdo que guardo con mucho cariño.\n\nCon amor, siempre. ♡"
+},
+
   { type:"Cupón", icon:"✳", title:"Vale por una cita", text:"Este cupón se puede canjear por una cita elegida por ti. Sin apuros, con muchas risas y con toda mi atención." },
   { type:"Recuerdo", icon:"⌁", title:"¿Te acuerdas de…?", text:"Hoy quiero que recordemos uno de esos momentos que quizá parecen pequeños, pero que guardo con muchísimo cariño. Aquí puedes escribir la anécdota que compartimos." },
   { 
