@@ -1,4 +1,4 @@
-/*
+2/*
   CALENDARIO PARA ROSARIO
   Personaliza los textos dentro de surprises.
   Para fotos, guarda tus imágenes en assets/fotos/ y usa:
@@ -80,6 +80,7 @@ function openDay(day){
   if(item.photo){
     const img=document.createElement("img");img.className="photo-placeholder";img.src=item.photo;img.alt="Fotografía de un recuerdo juntos";content.appendChild(img);
   
+
 if(item.songUrl){
     const link=document.createElement("a");
     link.href=item.songUrl;
@@ -88,6 +89,16 @@ if(item.songUrl){
     link.textContent="Escuchar nuestra canción ↗";
     content.appendChild(link);
   }
+
+  if(item.audioUrl){
+    const audio=document.createElement("audio");
+    audio.controls=true;
+    audio.preload="metadata";
+    audio.src=item.audioUrl;
+    audio.style.width="100%";
+    content.appendChild(audio);
+  }
+
 
   if(item.audioUrl){
     const audio=document.createElement("audio");
