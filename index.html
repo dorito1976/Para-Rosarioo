@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ef">
+  <meta name="description" content="Un pequeño regalo para Rosario: 25 días de recuerdos, canciones y sorpresas.">
+  <title>25 días para Rosario ♡</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Inicio">PARA ROSARIO <span>♡</span></a>
+      <span class="edition">DICIEMBRE 2026</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">UN PEQUEÑO REGALO, HECHO CON AMOR</p>
+      <h1>25 días,<br><em>mil razones</em><br>para sonreír.</h1>
+      <p class="intro-copy">Cada día es una sorpresa. Abre una ventanita y descubre algo que preparé para ti.</p>
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="progress-text">0 de 25 sorpresas abiertas</span><span id="progress-percent">0%</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+    </section>
+
+    <section class="calendar-section" aria-labelledby="calendar-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">TU CALENDARIO</p><h2 id="calendar-heading">Diciembre, para nosotros.</h2></div>
+        <span class="tiny-heart">♡</span>
+      </div>
+      <div class="calendar" id="calendar" aria-live="polite"></div>
+      <p class="lock-note"><span>✳</span> Una sorpresa nueva se desbloquea cada día, desde el 1 hasta el 25 de diciembre.</p>
+    </section>
+
+    <footer>
+      <p>HECHO CON MUCHO CARIÑO, PARA TI.</p>
+      <span>R <b>♡</b></span>
+    </footer>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close" type="button" aria-label="Cerrar" data-close>×</button>
+      <p class="eyebrow" id="modal-day">DÍA 01 · DICIEMBRE</p>
+      <div class="modal-icon" id="modal-icon">♡</div>
+      <h2 id="modal-title">Una sorpresa para ti</h2>
+      <div class="modal-content" id="modal-content"></div>
+      <p class="modal-signoff">Con amor, siempre. <span>♡</span></p>
+      <button class="done-button" type="button" id="done-button">Guardar este momento</button>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

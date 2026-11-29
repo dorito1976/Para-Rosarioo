@@ -1,0 +1,96 @@
+/*
+  CALENDARIO PARA ROSARIO
+  Personaliza los textos dentro de surprises.
+  Para fotos, guarda tus imágenes en assets/fotos/ y usa:
+  photo: "assets/fotos/nuestra-foto.jpg"
+  Para canciones, pega el enlace de Spotify/YouTube en songUrl.
+*/
+const surprises = [
+  { type:"Carta", icon:"♡", title:"Quería empezar diciéndote…", text:"Rosario, quería que diciembre tuviera algo distinto para ti. Preparé estos 25 días pensando en nosotros, en lo que hemos vivido y en todo lo bonito que todavía nos queda por vivir. Ojalá cada ventanita te saque una sonrisa. Te quiero muchísimo." },
+  { type:"Foto", icon:"▧", title:"Un recuerdo nuestro", text:"Aquí va una foto que me encanta de nosotros. Cada vez que la veo, vuelvo a ese momento.", photo:"" },
+  { type:"Canción", icon:"♫", title:"La canción de hoy", text:"Hay canciones que, sin querer, terminan teniendo tu nombre. Esta es una de ellas.", songUrl:"" },
+  { type:"Mensaje", icon:"♡", title:"Una de mis cosas favoritas", text:"Una de mis cosas favoritas de ti es esa forma tan tuya de hacer especiales hasta los momentos más simples." },
+  { type:"Cupón", icon:"✳", title:"Vale por una cita", text:"Este cupón se puede canjear por una cita elegida por ti. Sin apuros, con muchas risas y con toda mi atención." },
+  { type:"Recuerdo", icon:"⌁", title:"¿Te acuerdas de…?", text:"Hoy quiero que recordemos uno de esos momentos que quizá parecen pequeños, pero que guardo con muchísimo cariño. Aquí puedes escribir la anécdota que compartimos." },
+  { type:"Sorpresa", icon:"✧", title:"Una sorpresa para ti", text:"Hoy tienes una sorpresa pendiente. Cuando nos veamos, te la entrego. No vale hacer trampa e intentar adivinarla." },
+  { type:"Mensaje", icon:"♡", title:"Para un día cualquiera", text:"Por si hoy no te lo han dicho: eres una persona increíble y me siento muy afortunado de compartir mi vida contigo." },
+  { type:"Foto", icon:"▧", title:"Otro pedacito de nosotros", text:"Una foto para guardar y volver a mirar. Reemplaza este espacio por una imagen especial.", photo:"" },
+  { type:"Canción", icon:"♫", title:"Escúchala pensando en mí", text:"Te dejo una canción para acompañar un ratito de tu día.", songUrl:"" },
+  { type:"Cupón", icon:"✳", title:"Vale por una tarde juntos", text:"Una tarde sin mirar el reloj: paseo, algo rico y tiempo para nosotros. Tú eliges el plan." },
+  { type:"Carta", icon:"♡", title:"Lo que admiro de ti", text:"Admiro muchas cosas de ti, incluso algunas que quizá tú no notas. Me encanta tu manera de ser y la fuerza que tienes para seguir adelante." },
+  { type:"Recuerdo", icon:"⌁", title:"Un momento que repetiría", text:"Si pudiera volver a vivir un día contigo, elegiría este: [escribe aquí el día o momento y por qué]." },
+  { type:"Sorpresa", icon:"✧", title:"Abre cuando necesites cariño", text:"Imagina que te estoy dando un abrazo largo. De esos que dicen todo sin tener que explicar nada. Este abrazo queda reservado para ti." },
+  { type:"Foto", icon:"▧", title:"Nuestra pequeña galería", text:"Agrega aquí esa foto que siempre te hace sonreír.", photo:"" },
+  { type:"Mensaje", icon:"♡", title:"15 razones y contando", text:"No necesito una fecha especial para elegirte. Me gusta compartir contigo los días buenos, los complicados y todos los que están en medio." },
+  { type:"Canción", icon:"♫", title:"La banda sonora de hoy", text:"Otra canción para nuestra colección. Ojalá algún día la escuchemos juntos y nos acordemos de este calendario.", songUrl:"" },
+  { type:"Cupón", icon:"✳", title:"Vale por un abrazo infinito", text:"Canjeable en cualquier momento. No tiene vencimiento, límite de duración ni condiciones." },
+  { type:"Recuerdo", icon:"⌁", title:"Nuestra anécdota favorita", text:"Escribe aquí una anécdota divertida, un momento inesperado o una de esas cosas que solo nosotros entendemos." },
+  { type:"Carta", icon:"♡", title:"Gracias por estar", text:"Gracias por tu compañía, por las conversaciones, por las risas y por cada recuerdo que vamos construyendo. Me hace feliz tenerte en mi vida." },
+  { type:"Sorpresa", icon:"✧", title:"Una promesa pequeña", text:"Prometo seguir buscando formas de hacerte sonreír, escucharte y cuidar esos detalles que hacen que lo nuestro sea nuestro." },
+  { type:"Foto", icon:"▧", title:"Un recuerdo para guardar", text:"Este espacio es para una foto que represente algo bonito de este año.", photo:"" },
+  { type:"Cupón", icon:"✳", title:"Vale por una cita sorpresa", text:"Yo organizo el plan y tú solo tienes que venir conmigo. Fecha por acordar entre los dos." },
+  { type:"Carta", icon:"♡", title:"La víspera", text:"Mañana es Navidad, pero hoy quería recordarte que el mejor regalo no cabe en una caja: son todos los momentos que compartimos. Gracias por ser tú, Rosario." },
+  { type:"Especial", icon:"♡", title:"Feliz Navidad, Rosario", text:"Llegaste al último día de este pequeño calendario. Ojalá hayas sentido en cada mensaje un poquito de todo el cariño que te tengo. Mi deseo es seguir sumando recuerdos contigo, descubrir lugares, reírnos de tonteras y acompañarnos en lo que venga. Feliz Navidad, mi amor. Te quiero. ♡" }
+];
+
+const calendar = document.getElementById("calendar");
+const modal = document.getElementById("modal");
+const opened = new Set(JSON.parse(localStorage.getItem("rosario-opened-days") || "[]"));
+const today = new Date();
+const isDecember2026 = today.getFullYear() === 2026 && today.getMonth() === 11;
+const currentDay = isDecember2026 ? today.getDate() : (today.getFullYear() > 2026 ? 25 : 0);
+let activeDay = null;
+
+function updateProgress(){
+  const count = opened.size;
+  document.getElementById("progress-text").textContent = `${count} de 25 sorpresas abiertas`;
+  document.getElementById("progress-percent").textContent = `${Math.round(count/25*100)}%`;
+  document.getElementById("progress-fill").style.width = `${count/25*100}%`;
+}
+function renderCalendar(){
+  surprises.forEach((item,index)=>{
+    const day=index+1;
+    const available=day<=currentDay;
+    const button=document.createElement("button");
+    button.className="day"+(opened.has(day)?" opened":"");
+    button.type="button";
+    button.disabled=!available;
+    button.setAttribute("aria-label",available?`Abrir sorpresa del día ${day}`:`Día ${day}, todavía bloqueado`);
+    button.innerHTML=`<span class="day-number">${String(day).padStart(2,"0")}</span><span class="day-mark">${opened.has(day)?"♡":available?item.icon:"·"}</span>`;
+    if(available) button.addEventListener("click",()=>openDay(day));
+    calendar.appendChild(button);
+  });
+  updateProgress();
+}
+function openDay(day){
+  const item=surprises[day-1];
+  activeDay=day;
+  document.getElementById("modal-day").textContent=`DÍA ${String(day).padStart(2,"0")} · DICIEMBRE`;
+  document.getElementById("modal-icon").textContent=item.icon;
+  document.getElementById("modal-title").textContent=item.title;
+  const content=document.getElementById("modal-content");
+  content.replaceChildren();
+  const p=document.createElement("p");p.textContent=item.text;content.appendChild(p);
+  if(item.photo){
+    const img=document.createElement("img");img.className="photo-placeholder";img.src=item.photo;img.alt="Fotografía de un recuerdo juntos";content.appendChild(img);
+  }
+  if(item.songUrl){
+    const link=document.createElement("a");link.href=item.songUrl;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Escuchar nuestra canción ↗";content.appendChild(link);
+  }
+  document.getElementById("done-button").textContent=opened.has(day)?"Cerrar sorpresa":"Guardar este momento";
+  modal.classList.add("visible");modal.setAttribute("aria-hidden","false");
+}
+function closeModal(){
+  modal.classList.remove("visible");modal.setAttribute("aria-hidden","true");
+  if(activeDay&&!opened.has(activeDay)){
+    opened.add(activeDay);
+    localStorage.setItem("rosario-opened-days",JSON.stringify([...opened]));
+    calendar.children[activeDay-1].classList.add("opened");
+    calendar.children[activeDay-1].querySelector(".day-mark").textContent="♡";
+    updateProgress();
+  }
+}
+document.querySelectorAll("[data-close]").forEach(el=>el.addEventListener("click",closeModal));
+document.getElementById("done-button").addEventListener("click",closeModal);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&modal.classList.contains("visible"))closeModal()});
+renderCalendar();
