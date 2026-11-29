@@ -74,7 +74,15 @@ const surprises = [
   photo:"assets/fotos/05_momento_divertido.jpg"
 },
 
-  { type:"Canción", icon:"♫", title:"Escúchala pensando en mí", text:"Te dejo una canción para acompañar un ratito de tu día.", songUrl:"" },
+  
+{
+  type:"Canción",
+  icon:"♫",
+  title:"Bound 2 — Kanye West ❤️",
+  text:"Hay canciones que transmiten sentimientos difíciles de explicar.\n\nEspero que cuando la escuches te acuerdes de mí, mi wawa. ♡",
+  songUrl:"https://www.youtube.com/watch?v=BBAtAM7vtgc"
+},
+
   { type:"Cupón", icon:"✳", title:"Vale por una tarde juntos", text:"Una tarde sin mirar el reloj: paseo, algo rico y tiempo para nosotros. Tú eliges el plan." },
   { type:"Carta", icon:"♡", title:"Lo que admiro de ti", text:"Admiro muchas cosas de ti, incluso algunas que quizá tú no notas. Me encanta tu manera de ser y la fuerza que tienes para seguir adelante." },
   { type:"Recuerdo", icon:"⌁", title:"Un momento que repetiría", text:"Si pudiera volver a vivir un día contigo, elegiría este: [escribe aquí el día o momento y por qué]." },
